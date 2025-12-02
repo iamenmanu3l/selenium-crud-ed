@@ -1,0 +1,23 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Logs
+logs
+*.log
+
+# Frontend and Backend builds
+frontend/dist/
+backend/dist/
+
+# env files
+*.env
+
+# IDE config
+.vscode/
+.idea/
+
+# Reports
+tests/mochawesome-report/
